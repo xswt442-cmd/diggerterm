@@ -31,8 +31,9 @@ try {
         Copy-Item -LiteralPath (Join-Path $root $name) -Destination $stage
     }
     # Keep the README logo available when opening the Markdown from the ZIP.
-    New-Item -ItemType Directory -Path (Join-Path $stage 'icons') | Out-Null
-    Copy-Item -LiteralPath (Join-Path $root 'icons/diggerterm-icon.svg') -Destination (Join-Path $stage 'icons')
+    $logoDir = Join-Path $stage 'logo/transparent-bg'
+    New-Item -ItemType Directory -Path $logoDir -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $root 'logo/transparent-bg/diggerterm-logo-256.png') -Destination $logoDir
     if (Test-Path $archive) { Remove-Item $archive -Force }
     Compress-Archive -LiteralPath (Get-ChildItem $stage | ForEach-Object FullName) -DestinationPath $archive -CompressionLevel Optimal
 
@@ -40,7 +41,7 @@ try {
     $zip = [IO.Compression.ZipFile]::OpenRead($archive)
     try {
         $actual = @($zip.Entries | Where-Object { $_.Name -ne '' } | ForEach-Object { $_.FullName.Replace('\', '/') } | Sort-Object)
-        $expected = @(@('diggerterm.exe', 'README.md', 'README.en.md', 'CHANGELOG.md', 'LICENSE', 'icons/diggerterm-icon.svg') | Sort-Object)
+        $expected = @(@('diggerterm.exe', 'README.md', 'README.en.md', 'CHANGELOG.md', 'LICENSE', 'logo/transparent-bg/diggerterm-logo-256.png') | Sort-Object)
         if (($actual -join '|') -ne ($expected -join '|')) {
             throw "Unexpected archive content: $($actual -join ', ')"
         }

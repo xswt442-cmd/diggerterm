@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icons/diggerterm-icon.svg" alt="DiggerTerm" width="88" height="88">
+  <img src="logo/transparent-bg/diggerterm-logo-256.png" alt="DiggerTerm" width="88" height="88">
   <h1>DiggerTerm</h1>
   <p>A desktop workspace for multiple terminals, with sessions hosted by a background daemon</p>
   <p>

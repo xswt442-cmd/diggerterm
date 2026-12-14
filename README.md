@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icons/diggerterm-icon.svg" alt="DiggerTerm" width="88" height="88">
+  <img src="logo/transparent-bg/diggerterm-logo-256.png" alt="DiggerTerm" width="88" height="88">
   <h1>DiggerTerm</h1>
   <p>桌面多终端工作区，会话由后台 Daemon 托管</p>
   <p>
