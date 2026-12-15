@@ -6,7 +6,7 @@ require (
 	github.com/Microsoft/go-winio v0.6.4
 	github.com/aymanbagabas/go-pty v0.2.3
 	github.com/tdewolff/parse/v2 v2.25.0
-	github.com/wailsapp/wails/v3 v3.2.0-nightly.20261204
+	github.com/wailsapp/wails/v3 v3.2.0-nightly.20261205
 	golang.design/x/clipboard v0.11.0
 	golang.org/x/crypto v0.57.0
 	golang.org/x/sys v0.49.0
