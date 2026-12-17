@@ -8,8 +8,8 @@ require (
 	github.com/tdewolff/parse/v2 v2.25.0
 	github.com/wailsapp/wails/v3 v3.2.0-nightly.20261204
 	golang.design/x/clipboard v0.11.0
-	golang.org/x/crypto v0.57.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/crypto v0.61.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
@@ -23,5 +23,5 @@ require (
 	golang.org/x/exp/shiny v0.0.0-20250606033433-dcc06ee1d476 // indirect
 	golang.org/x/image v0.45.0 // indirect
 	golang.org/x/mobile v0.0.0-20250606033058-a2a15c67f36f // indirect
-	golang.org/x/term v0.46.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
 )
